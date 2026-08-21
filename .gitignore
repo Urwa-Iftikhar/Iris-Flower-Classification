@@ -1,0 +1,39 @@
+# Python cache files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Python packaging
+
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+
+# Environment variables
+
+.env
+
+# Logs
+
+*.log
